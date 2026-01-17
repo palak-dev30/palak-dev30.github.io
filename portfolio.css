@@ -1,0 +1,357 @@
+.main{
+    display: grid;
+    grid-template-rows: 450px 340px 250px 400px 400px 450px;
+    row-gap: 20px;
+}
+
+.intro{
+    background-image: radial-gradient(circle at top left, rgb(230, 146, 160),rgb(190, 109, 123), rgb(113, 57, 66), rgb(67, 28, 34));
+    display: grid;
+    grid-template-columns: 700px 700px;
+}
+
+.name{
+    display: inline-block;
+    margin-top: 130px;
+    margin-left: 100px;
+    font-size: 45px;
+    font-weight: 700;
+    color: rgb(255, 215, 222);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.desc{
+    display: inline-block;
+    font-size: 20px;
+    margin-left: 100px;
+    margin-top: 25px;
+    color: rgb(243, 187, 196);
+}
+
+.desc2{
+    display: inline-block;
+    font-size: 12px;
+    margin-left: 100px;
+    color: rgb(253, 236, 239);
+
+}
+
+.judge{
+    font-size: 27px;
+    margin-left: 100px;
+    margin-top: 5px;
+    width: 180px;
+    color: rgb(118, 32, 83);
+   
+
+}
+
+.discover{
+    display: inline-block;
+    margin-left: 100px;
+    margin-top:20px;
+    border-radius: 20px;
+    width: 250px;
+    font-size: 18px;
+    padding: 15px 25px;
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    color:rgb(255, 215, 222) ;
+    box-shadow: 0px 8px 7px rgb(109, 69, 76);
+    background-image: linear-gradient(45deg, rgb(218, 134, 148), rgb(152, 123, 161),rgb(226, 170, 179));
+    font-weight: 550;
+    cursor:grab;
+}
+
+.discover:hover{
+    box-shadow:0px 8px 20px rgb(109, 69, 76);
+}
+
+
+.large-box{
+    margin-left: 300px;
+    margin-top:80px;
+    height: 240px;
+    width: 195px;
+    border: none;
+    border-radius: 20px;
+    background-image: linear-gradient(135deg, rgb(195, 122, 170),rgb(233, 157, 170));
+    position: relative;
+}
+
+.small-box{
+    height: 200px;
+    width: 150px;
+    border: none;
+    border-radius: 20px;
+    background-image: linear-gradient(135deg,  rgb(195, 122, 170),rgb(233, 157, 170));
+    box-shadow: 0px 0px 10px ;
+    position: absolute;
+    top: 110px;
+    left: 1030px;
+
+}
+
+
+.img{
+    height: 200px;
+    border: none;
+    position: absolute;
+    top: 110px;
+    left: 1029px;
+    border-radius: 20px;
+
+}
+
+
+
+
+
+
+
+
+
+
+.about{
+    background-color: rgb(93, 66, 70);
+}
+
+.about-me{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 28px;
+    text-align: center;
+    padding-top: 50px;
+    color: rgb(243, 187, 196);
+    font-weight: bold;
+}
+
+.underline{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    text-align: center;
+    font-weight: 000;
+    color: rgb(243, 187, 196);
+}
+
+.me-buttons{
+    height: 150px;
+    width: 320px;
+    border-radius: 10px ;
+    border: none;
+    background-color: rgb(126, 82, 90);
+    box-shadow: 7px 5px 5px rgba(71, 53, 56, 0.5);
+}
+
+.me-buttons:hover{
+    border: solid;
+    border-color: rgb(99, 45, 61);
+    border-width: 3px 3px 3px 3px;
+    box-shadow: 7px 5px 0px rgba(71, 53, 56, 0.5);
+}
+
+
+.text{
+    color: rgb(243, 187, 196);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 19px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    padding-bottom: 0;
+    margin-top: 0;
+
+}
+
+.text2{
+    color: rgb(243, 187, 196);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+
+}
+
+
+
+
+
+
+.skills{
+    background-image: radial-gradient(circle at top right, rgb(70, 48, 60),rgb(99, 71, 87),rgb(143, 116, 132) );
+}
+
+.skill-text{
+   color: rgb(243, 187, 196);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 13px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.skill-button{
+    background-color: rgb(90, 49, 64);
+    color: rgb(230, 146, 160);
+    border: none;
+    border-radius: 20px;
+    padding: 10px 15px;
+    box-shadow: 2px 3px 5px rgb(69, 37, 49) ;
+    cursor:alias;
+    
+
+}
+
+.skill-button:hover{
+    background-color: rgb(128, 77, 95);
+    color: rgb(214, 147, 158);
+    box-shadow: 0px 0px 10px rgb(69, 37, 49) ;
+     margin-top: -15px;
+
+}
+
+
+
+
+
+
+
+.projects{
+    background-color: rgb(140, 120, 151);
+    display: grid;
+    grid-template-rows: 110px 190px;
+}
+
+.p-buttons{
+    height: 250px;
+    width: 250px;
+    border-radius: 10px ;
+    border: none;
+    background-color: rgb(69, 53, 77);
+    box-shadow: 7px 5px 5px rgba(71, 53, 56, 0.5);
+}
+
+.p-buttons:hover{
+     background-color: rgb(104, 81, 115);
+}
+
+
+.project-heading{
+    color: rgb(255, 219, 225);
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    transition: font-size 0.2s;
+}
+
+
+.project-desc{
+     color: rgb(184, 163, 167);
+     font-size: small;
+     font-family: 'Times New Roman',
+        Times,'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     transition: font-size 0.2s;
+}
+
+
+
+.exp{
+    background-image: linear-gradient(45deg, rgb(181, 123, 149), rgb(143, 96, 117),rgb(231, 157, 190));
+}
+
+.contact{
+    background-color: rgb(61, 35, 40);
+    display: grid;
+    grid-template-rows: 70px 270px 60px;
+    background-image: radial-gradient(circle at top left,rgb(92, 62, 68), rgb(61, 35, 40),rgb(46, 25, 29) );
+}
+
+.end-button{
+    margin-top: 20px;
+    background-color: rgb(207, 135, 147);
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-family: serif;
+    border-radius: 20px;
+    height: 50px;
+    width: 330px;
+    transition: background-color 0.1s ;
+}
+
+.textcontact{
+    color: rgb(243, 187, 196);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    padding-left: 350px;
+}
+
+.font{
+    font-weight: 600;
+    color: rgb(188, 116, 128);
+}
+
+.textbox{
+    margin-top: 20px;
+    margin-bottom: 0;
+    height: 30px;
+    width: 180px;
+    background-color: rgb(61, 35, 40);
+    border: solid;
+    border-color:  rgb(188, 116, 128);
+    border-radius: 8px;
+    margin-right: 10px;
+    padding-left: 10px;
+    color: white;
+
+}
+
+.textbox2{
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 0;
+    height: 100px;
+    width: 390px;
+    background-color: rgb(61, 35, 40);
+    border: solid;
+    border-color:  rgb(188, 116, 128);
+    border-radius: 8px;
+    margin-right: 10px;
+    padding-left: 10px;
+    text-align:center;
+    color: white;
+}
+
+
+
+
+.send-button{
+    margin-top:20px;
+    border-radius: 20px;
+    width: 400px;
+    font-size: 15px;
+    padding: 10px 20px;
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    color:rgb(255, 215, 222) ;
+    background-image: linear-gradient(45deg, rgb(218, 134, 148), rgb(152, 123, 161),rgb(226, 170, 179));
+    font-weight: 550;
+    cursor:grab;
+
+}
+
+.send-button:hover{
+    border: solid;
+    background-image: none;
+    background-color: rgba(71, 53, 56, 0);
+    border-width: 2px;
+    border-color: rgb(255, 215, 222);
+    margin-top:18px;
+}
+
+.end-button:hover{
+    background-color: rgb(177, 177, 137);
+}
